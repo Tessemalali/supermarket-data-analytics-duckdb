@@ -1,2 +1,1 @@
-# supermarket-data-analytics-duckdb
-End-to-end supermarket business analytics using SQL and DuckDB, covering sales forecasting, customer segmentation (RFM), churn analysis, market basket insights, and revenue profitability analysis
+An end-to-end supermarket analytics project using SQL and DuckDB to explore sales performance, forecast demand, segment customers using RFM analysis, evaluate customer churn, identify product category associations, and analyze revenue and gross profitability. The project demonstrates SQL querying, CTEs, window functions, business metrics, and data-driven decision support.
